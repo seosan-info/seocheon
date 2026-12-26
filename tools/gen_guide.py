@@ -1256,10 +1256,10 @@ def build_event_page(site: Site, tabs: list):
     own = len([e for e in items if str(e.get("region") or "").startswith(tok)])
     near = len(items) - own
     title = f"{site.label} 축제·주말 행사·어린이 공연 {fmt(len(items))}건 (내 지역 {own}·근교 {near}, {span}) | {site.label} 생활정보"
-    desc = (f"{site.label} 안에서 열리는 행사 {own}건과 차로 2시간 안 근교 {near}건, 모두 {fmt(len(items))}건을 월별로 정리했습니다. "
+    desc = (f"{site.label} 안에서 열리는 행사 {own}건과 차로 1시간 안 근교 {near}건, 모두 {fmt(len(items))}건을 월별로 정리했습니다. "
             f"축제·행사 {n_fest}건, 공연 {n_perf}건, 전시 {n_exh}건이며 기간·장소·시간·요금을 함께 적었습니다.")
     h1 = f"{site.label} 근처 축제·공연·전시 {fmt(len(items))}건 (내 지역 {own}·근교 {near})"
-    lead = (f"{site.label} 안에서 열리는 행사 {own}건과 차로 2시간 안 근교 행사 {near}건입니다. "
+    lead = (f"{site.label} 안에서 열리는 행사 {own}건과 차로 1시간 안 근교 행사 {near}건입니다. "
             f"축제·행사 {n_fest}건, 공연 {n_perf}건, 전시 {n_exh}건을 월별로 묶어 기간·장소·시간·요금을 적었습니다.")
     body = []
     order = list(months) if months else []
